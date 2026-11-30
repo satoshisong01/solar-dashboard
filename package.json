@@ -34,7 +34,7 @@
     "admin:create:test": "dotenv -e .env.test.local -- tsx scripts/admin-create.ts"
   },
   "dependencies": {
-    "better-auth": "1.7.4",
+    "better-auth": "1.7.7",
     "echarts": "6.1.0",
     "kysely": "0.29.5",
     "lucide-react": "1.45.0",
